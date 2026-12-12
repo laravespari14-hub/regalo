@@ -77,13 +77,13 @@
     <div class="actions"><button id="to-gift" disabled>Accetto le condizioni</button></div>
   </section>
 
-  <section class="panel hidden" id="gift-screen">
-    <div class="eyebrow">Documento riservato — consegna completata</div>
-    <h1>La sorpresa è tua.</h1>
-    <p>Come promesso, ecco il contenuto. Scaricalo e prenditi tutto il tempo necessario per elaborare.</p>
-    <img class="gift-image" src="regalo.png" alt="Immagine del regalo">
-    <a href="regalo.png" download="la-sorpresa.png"><button type="button">Scarica l'immagine</button></a>
-  </section>
+  <section class="panel hidden" id="gift-screen"
+  style="padding:0; background:transparent; border:0; box-shadow:none;">
+  <a href="regalo.png" download="la-sorpresa.png">
+    <img src="regalo.png" alt="Regalo"
+      style="display:block; width:100%; height:auto;">
+  </a>
+</section>
 </main>
 <script>
   // Orario italiano: 19 dicembre 2026, ore 00:30 (CET, UTC+1).
